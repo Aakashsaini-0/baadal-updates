@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baadal · AI companion for Windows</title>
+<meta name="description" content="Baadal: your AI companion for Windows. One-click download.">
+<style>
+  :root { --bg:#131316; --panel:#1f1f25; --fg:#ececf1; --dim:#8e8ea0; --accent:#8b7cf6; --accent2:#a99cf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         background:radial-gradient(1200px 600px at 50% -10%, #2a2346 0%, var(--bg) 60%); color:var(--fg);
+         font-family:"Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { width:min(560px, 92vw); text-align:center; padding:48px 0; }
+  .logo { font-size:72px; line-height:1; filter:drop-shadow(0 8px 30px rgba(139,124,246,.45)); }
+  h1 { font-size:44px; margin:14px 0 6px; letter-spacing:.5px; }
+  .tag { color:var(--dim); font-size:17px; margin:0 0 34px; }
+  a.dl { display:inline-flex; align-items:center; gap:12px; padding:18px 34px; border-radius:14px;
+         background:var(--accent); color:#fff; font-size:20px; font-weight:700; text-decoration:none;
+         box-shadow:0 10px 40px rgba(139,124,246,.35); transition:transform .12s, background .12s; }
+  a.dl:hover { background:var(--accent2); transform:translateY(-2px); }
+  .meta { color:var(--dim); font-size:13px; margin-top:14px; }
+  ol { text-align:left; background:var(--panel); border-radius:14px; padding:22px 22px 22px 44px;
+       margin:38px 0 0; line-height:1.75; color:#d6d6df; }
+  .note { margin-top:14px; font-size:13px; color:var(--dim); }
+  footer { margin-top:34px; font-size:12px; color:#5d5d6b; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">☁</div>
+  <h1>Baadal</h1>
+  <p class="tag">Aapka apna AI companion, Windows ke liye.</p>
+
+  <a class="dl" href="https://github.com/Aakashsaini-0/baadal-updates/releases/latest/download/BaadalSetup.exe">
+    ⬇&nbsp; Download for Windows
+  </a>
+  <div class="meta"><span id="ver">Latest version</span> · Windows 10 / 11 (64-bit) · free</div>
+
+  <ol>
+    <li><b>Download</b> dabao. <code>BaadalSetup.exe</code> aa jaayega.</li>
+    <li>File kholo aur <b>Install</b> dabao. Sab kuch apne aap ho jaata hai.</li>
+    <li>Baadal khulega. <b>Settings</b> me apni AI API key daalo, bas.</li>
+  </ol>
+  <p class="note">Pehli baar Windows "Windows protected your PC" dikha sakta hai: <b>More info → Run anyway</b>.<br>
+  Naye updates app me khud aa jaate hain.</p>
+  <footer>© Baadal</footer>
+</main>
+<script>
+  fetch("https://api.github.com/repos/Aakashsaini-0/baadal-updates/releases/latest")
+    .then(r => r.ok ? r.json() : null)
+    .then(j => { if (j && j.tag_name) document.getElementById("ver").textContent = "Version " + j.tag_name.replace(/^v/, ""); })
+    .catch(() => {});
+</script>
+</body>
+</html>
