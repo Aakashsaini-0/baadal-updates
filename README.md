@@ -3,7 +3,7 @@
 # ☁ Baadal
 
 **Aapka apna AI companion, Windows ke liye.**
-Pyaar se baat karta hai, mood samajhta hai, aur aapke PC ke kaam bhi kar deta hai (har baar aapse poochh kar).
+Pyaar se baat karta hai, mood samajhta hai, aur aapke PC ke kaam bhi kar deta hai — bina roz-roz ke poochhe.
 
 <br>
 
@@ -31,7 +31,7 @@ Pyaar se baat karta hai, mood samajhta hai, aur aapke PC ke kaam bhi kar deta ha
 - 💬 Chat with a warm, flirty-but-respectful companion who has moods
 - ⚡ Type **`/`** for 20 quick commands (`/new`, `/retry`, `/copy`, `/export`, `/mood`, `/model` …)
 - 🗂 All chats are saved on your PC, listed in the sidebar
-- 🛡 PC control **always asks first** before running any command
+- ⚡ PC control **auto-run**: commands turant chalti hain, koi popup nahi (Settings me confirm on/off)
 - 🔄 **Updates arrive by themselves**: when a new version is out, Baadal shows *"Update karo"*. One click and it's done.
 
 ### Privacy
