@@ -2,7 +2,7 @@
 
 # ☁ Baadal
 
-**Aapka apna AI companion, Windows ke liye.**
+**Aapka apna Abliterated AI companion, Windows ke liye.**
 Pyaar se baat karta hai, mood samajhta hai, aur aapke PC ke kaam bhi kar deta hai — bina roz-roz ke poochhe.
 
 <br>
