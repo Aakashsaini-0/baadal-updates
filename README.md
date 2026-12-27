@@ -19,7 +19,7 @@
 ---
 
 ### Install in 3 steps
-1. **Download** above (`BaadalSetup.exe`, about 11 MB).
+1. **Download** above (`BaadalSetup.exe`, about 48 MB).
 2. Open it and press **Install**. Admin password is not needed, and everything unpacks by itself.
 3. Baadal opens. In **Settings**, pick a provider (Gemini / DeepSeek / OpenAI / Ollama …) and paste your API key. There is a "API key kahan milegi?" link right there.
 
