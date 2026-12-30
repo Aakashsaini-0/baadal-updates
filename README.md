@@ -2,7 +2,7 @@
 
 # ☁ Baadal
 
-**Aapka apna Abliterated AI companion, Windows ke liye.**
+**Your own abliterated AI companion for Windows.**
 <br>
 
 <a href="https://github.com/Aakashsaini-0/baadal-updates/releases/latest/download/BaadalSetup.exe">
@@ -21,107 +21,107 @@
 ### Install in 3 steps
 1. **Download** above (`BaadalSetup.exe`, about 48 MB).
 2. Open it and press **Install**. Admin password is not needed, and everything unpacks by itself.
-3. Baadal opens. In **Settings**, pick a provider (Gemini / DeepSeek / OpenAI / Ollama …) and paste your API key. There is a "API key kahan milegi?" link right there.
+3. Baadal opens. In **Settings**, pick a provider (Gemini / DeepSeek / OpenAI / Ollama …) and paste your API key. There is a link that shows where to get a key.
 
 > **Windows SmartScreen** may say *"Windows protected your PC"* the first time. Click **More info → Run anyway**.
 
-📱 **Phone se chalana hai?** [Permanent server banane ka aasaan tareeka, step by step](#-permanent-server-phone-se-baadal-kahin-se-bhi)
+📱 **Want to use it from your phone?** [Set up a permanent server, step by step](#-permanent-server-use-baadal-from-anywhere)
 
 ### What you get
 - 💬 Chat with a warm, flirty-but-respectful companion who has moods
-- ⚡ Type **`/`** for 20 quick commands (`/new`, `/retry`, `/copy`, `/export`, `/mood`, `/model` …)
+- ⚡ Type **`/`** for quick commands (`/new`, `/retry`, `/copy`, `/export`, `/mood`, `/model` …)
 - 🗂 All chats are saved on your PC, listed in the sidebar
-- ⚡ PC control **auto-run**: commands turant chalti hain, koi popup nahi (Settings me confirm on/off)
-- 🔄 **Updates arrive by themselves**: when a new version is out, Baadal shows *"Update karo"*. One click and it's done.
+- ⚡ PC control **auto-run**: commands run right away, without a popup (you can switch confirmation on in Settings)
+- 🔄 **Updates arrive by themselves**: when a new version is out, Baadal tells you. One click and it's done.
 
-## 🌍 Permanent server: phone se Baadal, kahin se bhi
+## 🌍 Permanent server: use Baadal from anywhere
 
-Phone aur PC **ek hi Wi-Fi** par hain? Tab server ki zaroorat nahi. Baadal mein `/connect wifi` likhiye, bas.
+Are your phone and PC on the **same Wi-Fi**? Then you do not need a server. Type `/connect wifi` in Baadal, that's all.
 
-Ghar se **bahar** se bhi PC chalana hai? Tab apna khud ka free server banaiye. Ek baar banana hai, phir hamesha online rehta hai.
+Want to reach your PC when you are **away from home**? Set up your own free server. You do it once, and it stays online.
 
-- 💸 **Free:** Cloudflare ka free plan kaafi hai
-- ⏱ **Time:** lagbhag 5 se 10 minute
-- 🧑‍💻 **Coding:** bilkul nahi, bas neeche ki lines copy-paste
+- 💸 **Cost:** free, Cloudflare's free plan is enough
+- ⏱ **Time:** about 5 to 10 minutes
+- 🧑‍💻 **Coding:** none, you only copy and paste the lines below
 
-### Pehle ye do cheezein
-1. PC par **Baadal v7.0 ya naya**. Server ki files usi ke saath aati hain, alag download nahi karni.
-2. Phone mein **[Baadal app](https://github.com/Aakashsaini-0/baadal-android/releases/latest)**.
+### Before you start
+1. **Baadal v7.0 or newer** on your PC. The server files come with it, there is nothing extra to download.
+2. The **[Baadal app](https://github.com/Aakashsaini-0/baadal-android/releases/latest)** on your phone.
 
-### Step 1: Free Cloudflare account banaiye
-[dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up) kholiye, email aur password daaliye. Phir apne email mein aaya **verify** link dabaiye.
+### Step 1: Create a free Cloudflare account
+Open [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up) and enter an email address and a password. Then click the **verification link** in the email you receive.
 
-### Step 2: Node.js install kijiye
-**Start** dabaiye, `cmd` likhiye aur **Command Prompt** kholiye. (PowerShell nahi, usme ye commands ruk sakti hain.) Ye line paste karke Enter dabaiye:
+### Step 2: Install Node.js
+Press **Start**, type `cmd` and open **Command Prompt**. (Not PowerShell, it may block these commands.) Paste this line and press Enter:
 
 ```bat
 winget install OpenJS.NodeJS.LTS
 ```
 
-Poora hone par Command Prompt **band karke dobara kholiye**. Node.js pehle se hai to ye step chhod dijiye.
+When it is finished, **close Command Prompt and open it again**. Skip this step if you already have Node.js.
 
-### Step 3: Server ke folder mein jaiye
+### Step 3: Go to the server folder
 ```bat
 cd /d "%LOCALAPPDATA%\Programs\Baadal\app\relay"
 ```
 
-### Step 4: Cloudflare mein login
+### Step 4: Log in to Cloudflare
 ```bat
 npx wrangler@4 login
 ```
 
-- `Ok to proceed? (y)` aaye to `y` likh kar Enter.
-- Browser khulega. **Allow** dabaiye, phir Command Prompt par wapas aaiye.
+- If it asks `Ok to proceed? (y)`, type `y` and press Enter.
+- Your browser opens. Click **Allow**, then go back to Command Prompt.
 
-### Step 5: Server chalu kijiye
+### Step 5: Start the server
 ```bat
 npx wrangler@4 deploy
 ```
 
-- Pehli baar ye **workers.dev** ke liye ek naam poochega. `y` dabaiye aur koi bhi chhota naam likhiye, jaise `mera-naam`.
-- Aakhir mein aapke server ka address dikhega. **Ise copy kar lijiye:**
+- The first time, it asks for a **workers.dev** name. Press `y` and type any short name, for example `my-name`.
+- At the end it shows the address of your server. **Copy it:**
 
 ```
-https://baadal-relay.mera-naam.workers.dev
+https://baadal-relay.my-name.workers.dev
 ```
 
-Jaanchne ke liye ise browser mein kholiye. `Baadal relay is running.` dikhna chahiye. Naya address chalu hone mein kuch minute lag sakte hain.
+To check it, open the address in your browser. You should see `Baadal relay is running.` A new address can take a few minutes to work.
 
-### Step 6: PC par account banaiye (turant)
-1. Baadal mein likhiye: `/connect server`
-2. **Server:** Step 5 wala address
-3. **Name:** koi naam, 3 se 32 akshar (a-z, 0-9)
-4. **Password:** kam se kam 10 akshar
-5. **Create account** dabaiye
+### Step 6: Create your account on the PC (right away)
+1. In Baadal, type `/connect server`
+2. **Server:** the address from step 5
+3. **Name:** any name, 3 to 32 characters (a-z, 0-9)
+4. **Password:** at least 10 characters
+5. Click **Create account**
 
-> ⚠️ **Ye step turant kijiye.** Server par sirf **pehla** account banta hai. Uske baad koi aur aapke server par account nahi bana sakta.
+> ⚠️ **Do this step right away.** Only the **first** account can be created on your server. After that, nobody else can create one.
 
-### Step 7: Phone ko jodiye
-1. Phone mein Baadal app kholiye aur **Permanent server** chuniye
-2. Wahi **Server**, **Name** aur **Password** daaliye, phir **Sign in**
-3. PC par Baadal poochega ki phone ko aane dena hai ya nahi. **Allow** dabaiye
+### Step 7: Connect your phone
+1. Open the Baadal app and choose **Permanent server**
+2. Enter the same **Server**, **Name** and **Password**, then tap **Sign in**
+3. Baadal on your PC asks whether the phone may connect. Click **Allow**
 
-🎉 **Ho gaya!** Ab phone kahin se bhi judega. Bas PC on ho aur Baadal khula ho.
+🎉 **Done!** Your phone now connects from anywhere. The PC only has to be on, with Baadal open.
 
-### Kuch atak jaaye to
+### If something does not work
 
-| Kya dikha | Kya karein |
+| What you see | What to do |
 |---|---|
-| `'npx' is not recognized` | Command Prompt band karke dobara kholiye. Phir bhi aaye to Step 2 dobara |
-| `The system cannot find the path specified` | Baadal install nahi hai ya purana hai. [Naya install kijiye](https://github.com/Aakashsaini-0/baadal-updates/releases/latest) |
-| Deploy email verify karne ko kahe | Cloudflare ke email ka link dabaiye, phir Step 5 dobara |
-| Phone par "Your PC did not come" | PC on hai? Baadal khula hai? PC par `/connect server` mein usi account se sign in hai? |
-| "Too many wrong tries" | 15 minute rukiye |
-| "This server already has its owner's account" | Account ban chuka hai. **Sign in** kijiye, Create account nahi |
-| Password bhool gaye | Step 3 karke `npx wrangler@4 delete` chalaiye, phir Step 5 se dobara |
+| `'npx' is not recognized` | Close Command Prompt and open it again. If it still appears, repeat step 2 |
+| `The system cannot find the path specified` | Baadal is not installed, or it is too old. [Install the latest version](https://github.com/Aakashsaini-0/baadal-updates/releases/latest) |
+| Deploy asks you to verify your email | Click the link in Cloudflare's email, then repeat step 5 |
+| "Your PC did not come" on the phone | Is the PC on? Is Baadal open? Is it signed in with the same account under `/connect server`? |
+| "Too many wrong tries" | Wait 15 minutes |
+| "This server already has its owner's account" | The account exists already. Use **Sign in**, not Create account |
+| You forgot the password | Do step 3, run `npx wrangler@4 delete`, then start again from step 5 |
 
-### Kya ye safe hai?
-- Phone aur PC ke beech sab kuch **encrypted** rehta hai. Server use sirf aage bhejta hai, padh nahi sakta.
-- Aapka password server tak jaata hi nahi. Server par account ka naam aur password se bana hash rehta hai. Chat ya log kuch nahi.
-- Server **aapke apne** Cloudflare account mein hai.
+### Is it safe?
+- Everything between your phone and your PC is **encrypted**. The server only passes it on and cannot read it.
+- Your password never reaches the server. The server keeps the account name and hashes made from your password and sign-ins. No chats, no log.
+- The server runs in **your own** Cloudflare account.
 
 ### Free limit
-Free plan mein roz 100,000 requests milti hain. Khatam ho jaayein to server subah **5:30 baje (IST)** phir chalta hai. Ghar ke Wi-Fi par phone seedha PC se judta hai, tab server kharch nahi hota.
+The free plan includes 100,000 requests a day. If you use them up, the server works again after 00:00 UTC. On your home Wi-Fi the phone connects straight to the PC and does not use the server.
 
 ---
 
